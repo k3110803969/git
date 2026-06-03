@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>青禾小馆 | 城市里的当季餐桌</title>
+    <meta
+      name="description"
+      content="青禾小馆餐馆首页，提供当季菜单、招牌菜、订位和营业信息。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="青禾小馆首页">
+        <span class="brand-mark">QH</span>
+        <span>青禾小馆</span>
+      </a>
+      <nav class="main-nav" aria-label="页面导航">
+        <a href="#menu">菜单</a>
+        <a href="#story">餐厅</a>
+        <a href="#visit">到店</a>
+      </nav>
+      <a class="nav-action" href="#reserve">
+        <i data-lucide="calendar-check" aria-hidden="true"></i>
+        订位
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">当季风味 · 开放式厨房 · 手作甜点</p>
+          <h1 id="hero-title">青禾小馆</h1>
+          <p class="hero-copy">
+            把清晨市场里的新鲜食材，做成一顿温柔、利落、值得慢慢吃完的晚餐。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#reserve">
+              <i data-lucide="utensils" aria-hidden="true"></i>
+              预订餐桌
+            </a>
+            <a class="ghost-btn" href="#menu">浏览菜单</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="今日推荐">
+          <span>今日推荐</span>
+          <strong>炭烤迷迭香羊排</strong>
+          <p>配烤南瓜、酸奶薄荷酱与一杯小馆自酿梅子气泡饮。</p>
+        </aside>
+      </section>
+
+      <section class="quick-info" aria-label="餐馆信息">
+        <div>
+          <span>营业时间</span>
+          <strong>11:30 - 22:00</strong>
+        </div>
+        <div>
+          <span>人均</span>
+          <strong>¥168 起</strong>
+        </div>
+        <div>
+          <span>位置</span>
+          <strong>梧桐路 18 号</strong>
+        </div>
+        <div>
+          <span>电话</span>
+          <strong>021-8848-1024</strong>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <p class="eyebrow">Seasonal menu</p>
+          <h2 id="menu-title">招牌菜单</h2>
+        </div>
+        <div class="menu-tabs" role="tablist" aria-label="菜单分类">
+          <button class="tab-button active" type="button" data-filter="all">全部</button>
+          <button class="tab-button" type="button" data-filter="main">主菜</button>
+          <button class="tab-button" type="button" data-filter="dessert">甜点</button>
+          <button class="tab-button" type="button" data-filter="drink">饮品</button>
+        </div>
+        <div class="menu-grid">
+          <article class="dish-card" data-category="main">
+            <img
+              src="assets/dish-greens.png"
+              alt="摆盘精致的鲜蔬谷物餐盘"
+            />
+            <div>
+              <div class="dish-title">
+                <h3>春蔬谷物碗</h3>
+                <span>¥68</span>
+              </div>
+              <p>藜麦、烤芦笋、糖渍番茄、香草油醋汁。</p>
+            </div>
+          </article>
+          <article class="dish-card" data-category="main">
+            <img
+              src="assets/dish-beef.png"
+              alt="煎烤肉类与配菜"
+            />
+            <div>
+              <div class="dish-title">
+                <h3>黑椒慢烤牛肋</h3>
+                <span>¥138</span>
+              </div>
+              <p>低温慢烤 6 小时，配土豆泥与红酒汁。</p>
+            </div>
+          </article>
+          <article class="dish-card" data-category="dessert">
+            <img
+              src="assets/dish-dessert.png"
+              alt="玻璃杯中的酸奶浆果甜点"
+            />
+            <div>
+              <div class="dish-title">
+                <h3>莓果酸奶杯</h3>
+                <span>¥42</span>
+              </div>
+              <p>希腊酸奶、蜂蜜脆粒、覆盆子与柠檬皮。</p>
+            </div>
+          </article>
+          <article class="dish-card" data-category="drink">
+            <img
+              src="assets/dish-drink.png"
+              alt="橙色气泡饮品"
+            />
+            <div>
+              <div class="dish-title">
+                <h3>柚子气泡冷萃</h3>
+                <span>¥36</span>
+              </div>
+              <p>冷萃茶、柚子、海盐与轻盈气泡。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story-section" id="story" aria-labelledby="story-title">
+        <div class="story-image" role="img" aria-label="温暖灯光下的餐馆室内"></div>
+        <div class="story-copy">
+          <p class="eyebrow">About us</p>
+          <h2 id="story-title">认真做一间让人放松下来的餐馆</h2>
+          <p>
+            青禾小馆每天根据市场供应调整小部分菜单。我们偏爱明亮的酸度、干净的香草气息，
+            以及刚刚好的炭火味，让一顿饭有层次，也不失轻松。
+          </p>
+          <div class="story-stats">
+            <div><strong>24</strong><span>款当季菜品</span></div>
+            <div><strong>4.8</strong><span>顾客评分</span></div>
+            <div><strong>32</strong><span>个舒适座位</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reserve-section" id="reserve" aria-labelledby="reserve-title">
+        <div>
+          <p class="eyebrow">Reservation</p>
+          <h2 id="reserve-title">今晚留一张桌</h2>
+          <p>提交后我们会在 10 分钟内确认座位。周五和周六建议提前一天预订。</p>
+        </div>
+        <form class="reserve-form" id="reserve-form">
+          <label>
+            姓名
+            <input type="text" name="name" placeholder="您的称呼" required />
+          </label>
+          <label>
+            人数
+            <select name="party" required>
+              <option value="2">2 位</option>
+              <option value="3">3 位</option>
+              <option value="4">4 位</option>
+              <option value="6">5-6 位</option>
+            </select>
+          </label>
+          <label>
+            时间
+            <input type="time" name="time" value="19:00" min="11:30" max="21:30" required />
+          </label>
+          <button class="primary-btn" type="submit">
+            <i data-lucide="send" aria-hidden="true"></i>
+            确认预订
+          </button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="visit-section" id="visit" aria-labelledby="visit-title">
+        <div class="section-heading">
+          <p class="eyebrow">Visit</p>
+          <h2 id="visit-title">到店信息</h2>
+        </div>
+        <div class="visit-grid">
+          <div>
+            <i data-lucide="map-pin" aria-hidden="true"></i>
+            <h3>地址</h3>
+            <p>上海市梧桐路 18 号，近云杉街地铁站 3 号口。</p>
+          </div>
+          <div>
+            <i data-lucide="clock" aria-hidden="true"></i>
+            <h3>营业</h3>
+            <p>午餐 11:30 - 14:30，晚餐 17:30 - 22:00，周一不休。</p>
+          </div>
+          <div>
+            <i data-lucide="car" aria-hidden="true"></i>
+            <h3>停车</h3>
+            <p>沿街少量停车位，步行 3 分钟可达梧桐路公共停车场。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>青禾小馆</span>
+      <span>城市里的当季餐桌</span>
+    </footer>
+  </body>
+</html>
